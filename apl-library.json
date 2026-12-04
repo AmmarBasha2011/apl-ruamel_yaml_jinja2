@@ -1,0 +1,20 @@
+{
+  "name": "ruamel_yaml_jinja2",
+  "package": "ruamel.yaml.jinja2",
+  "version": "1.0.0",
+  "title": "مكتبة ruamel_yaml_jinja2 — مكتبة ruamel للغة APL للغة APL",
+  "description": "مكتبة ruamel للغة APL. كلمات عربية للغة APL تلف حزمة ruamel.",
+  "entry": "ruamel_yaml_jinja2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ruamel.yaml.jinja2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ruamel_yaml_jinja2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ruamel_yaml_jinja2"
+}
